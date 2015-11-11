@@ -1,0 +1,6 @@
+# Plen2
+
+Plen2 is an open source robot that has  
+
+1 several motors  
+2 motion-learning capability
