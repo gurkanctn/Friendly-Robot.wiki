@@ -1,16 +1,22 @@
-This is the top level Requirements for the Easy Robot.
+This is the top level Specifications for the Easy Robot (ALF).
 
-1 EzRobot has smooth movement capability  
-2 EzRobot has modes of operation:
+1 ALF has smooth movement capability (not to HARM people and objects, and to be interpreted as animated as possible) 
+2 ALF has these modes of operation:
  
-     1. Standby  
+     1. Standby (=SBY) (DEFAULT)
      2. Remote controlled  
      3. Autonomous  
      4. Education   
      5. Demo & entertainment  
 
-3 EzRobot has 1 hour endurance in any active mode; target 2 hours.
+3 ALF has 1 hour endurance in any active (non Sby) mode; target 2 hours.
 
-4 EzRobot has 8 hours of endurance in Standby mode.
+4 ALF has 8 hours of endurance in Standby mode.
 
-5 EzRobot informs the user of its status, and submits signals (audio-visual) for important events.
+5 ALF informs the user of its status, and submits signals (audio-visual) for important events.
+
+6 ALF runs a FirmWare, which allows also Applications to be installed.
+
+7. ALF, receives and installs its FW and Application updates, automatically or upon user request.
+
+8. ALF can submit anonymous usage and interaction data to the ALF_Central_HQ for debug and improvement purposes.
