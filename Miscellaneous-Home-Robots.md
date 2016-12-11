@@ -6,3 +6,7 @@ Plen2 is an open source robot that has
 2 motion-learning capability
 
 # ez robot
+
+
+# Alpha2
+http://alpha2.uk/index.php
