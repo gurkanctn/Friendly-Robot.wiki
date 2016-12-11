@@ -10,3 +10,5 @@ Plen2 is an open source robot that has
 
 # Alpha2
 http://alpha2.uk/index.php
+
+#Sihirbaz from Arçelik
