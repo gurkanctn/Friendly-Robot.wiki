@@ -12,3 +12,6 @@ Plen2 is an open source robot that has
 http://alpha2.uk/index.php
 
 #Sihirbaz from Arçelik
+
+#Cozmo from Anki
+https://anki.com/en-us/cozmo
