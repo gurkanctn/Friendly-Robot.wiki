@@ -15,3 +15,6 @@ http://alpha2.uk/index.php
 
 #Cozmo from Anki
 https://anki.com/en-us/cozmo
+
+#Buddy
+https://adoptbuddy.com/en/content/9-faq-en
