@@ -1,7 +1,7 @@
 This is the top level Specifications for the Friendly Robot (ALF).
 
-1 ALF has smooth movement capability (not to HARM people and objects, and to be interpreted as animated/live as possible) 
-2 ALF has these modes of operation:
+1. ALF has smooth movement capability (not to HARM people and objects, and to be interpreted as animated/live as possible)
+1. ALF has these modes of operation:
  
      1. Standby (=SBY) (DEFAULT)
      2. Remote controlled  
