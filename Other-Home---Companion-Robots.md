@@ -1,3 +1,5 @@
+# [Tyche AI Robot](https://tyche.club/videos/)
+
 # [Plen2](https://plen.jp/)
 
 Plen2 is an open source robot that has  
