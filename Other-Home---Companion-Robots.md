@@ -24,3 +24,7 @@ https://anki.com/en-us/cozmo
 
 #Buddy
 https://adoptbuddy.com/en/content/9-faq-en
+
+
+#Akno
+https://youtu.be/8Yy_FHPA3pw
